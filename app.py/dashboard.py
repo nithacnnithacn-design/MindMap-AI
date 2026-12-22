@@ -163,7 +163,7 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 st.sidebar.title("🧠 MindMap AI")
-st.sidebar.subhe
+st.sidebar.subheader("Your Personal AI Learning Assistant")
     # Study Progress Tracker
 
 st.divider()
