@@ -49,3 +49,35 @@ Created as a student project using Python and Streamlit.
 ## 📸 Project Screenshots
 
 Explore the different features of MindMap AI through the screenshots below.
+
+### 1. Home Dashboard
+![Home Dashboard](screenshots/01_Home_Dashboard.png)
+
+### 2. AI Study Assistant
+![AI Study Assistant](screenshots/02_AI_Study_Assistant.png)
+
+### 3. Smart Study Planner
+![Study Planner](screenshots/03_Smart_Study_Planner.png)
+
+### 4. Learning Progress
+![Learning Progress](screenshots/04_Learning_Progress.png)
+### 5. Study Analytics
+![Study Analytics](screenshots/05_Study_Analytics.png)
+
+### 6. Practice Quiz
+![Practice Quiz](screenshots/06_Practice_Quiz.png)
+
+### 7. Study Notes
+![Study Notes](screenshots/07_Study_Notes.png)
+
+### 8. Revision Reminders
+![Revision Reminders](screenshots/08_Revision_Reminders.png)
+
+### 9. Subject Library
+![Subject Library](screenshots/09_Subject_Library.png)
+
+### 10. Study Goals
+![Study Goals](screenshots/10_Study_Goals.png)
+
+### 11. Dashboard Settings
+![Dashboard Settings](screenshots/11_Dashboard_Settings.png)
