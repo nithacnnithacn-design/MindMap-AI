@@ -44,3 +44,8 @@ To make learning more organized, interactive, and productive through a centraliz
 👩‍💻 Developer
 
 Created as a student project using Python and Streamlit.
+
+
+## 📸 Project Screenshots
+
+Explore the different features of MindMap AI through the screenshots below.
