@@ -1,4 +1,9 @@
-🧠 MindMap AI
+# 🧠 MindMap AI
+
+## 🚀 Live Demo
+[Click here to explore MindMap AI](https://nithacnnithacn-design-mindmap-ai-app-pydashboard-7bfwm5.streamlit.app/)
+
+### Your Personal AI Learning Assistant
 
 Your Personal AI Learning Assistant
 
