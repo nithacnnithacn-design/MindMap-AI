@@ -85,4 +85,5 @@ Explore the different features of MindMap AI through the screenshots below.
 ![Study Goals](screenshots/10_Study_Goals.png)
 
 ### 11. Dashboard Settings
-![Dashboard Settings](https://github.com/nithacnnithacn-design/MindMap-AI/blob/main/screenshots/11_Dashboard_Settings.png)
+
+<img src="screenshots/11_Dashboard_Settings.png" alt="Dashboard Settings" width="700">
