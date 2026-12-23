@@ -2,53 +2,45 @@
 
 Your Personal AI Learning Assistant
 
-MindMap AI is a student-focused learning dashboard designed to help students organize their studies, plan learning activities, monitor progress, and improve their learning experience.
+MindMap AI is a smart learning dashboard designed to help students organize their studies, track learning progress, and achieve academic goals.
 
 ✨ Features
 
-1. Home Dashboard – Overview of the learning space.
-2. AI Study Assistant – Learning assistance.
-3. Smart Study Planner – Organize study activities.
-4. Learning Progress – Track learning progress.
-5. Study Analytics – View study insights.
-6. Practice Quiz – Test knowledge through quizzes.
+1. Home – Personalized learning dashboard.
+2. AI Study Assistant – Get help with learning topics.
+3. Smart Study Planner – Organize study schedules.
+4. Learning Progress – Track topic completion.
+5. Study Analytics – Visualize learning activity.
+6. Practice Quiz – Test your knowledge.
 7. Study Notes – Organize study notes.
-8. Revision Reminders – Manage revision schedules.
+8. Revision Reminders – Manage revision tasks.
 9. Subject Library – Organize learning subjects.
-10. Study Goals – Set learning goals.
-11. Dashboard Settings – Personalize dashboard preferences.
+10. Study Goals – Set academic goals.
+11. Dashboard Settings – Customize dashboard settings.
 
 🛠️ Technologies Used
 
 - Python
 - Streamlit
-- Libraries listed in requirements.txt
+- Pandas
+- Plotly
+- ReportLab
 
-🎯 Project Objective
+🚀 Run Locally
 
-To provide students with a simple and organized platform for planning, tracking, and managing their learning activities.
+1. Clone this repository.
+2. Install the required dependencies:
 
-👩‍💻 Project Information
-
-Project Name: MindMap AI
-Project Type: Academic / Portfolio Project
-Specialization: BCA – Artificial Intelligence and Machine Learning
-Year: 2026
-
-🚀 Future Improvements
-
-- Enhanced AI-powered learning recommendations.
-- Personalized learning insights.
-- Additional interactive learning tools.
-## ▶️ How to Run the Project
-
-1. Install Python.
-2. Install the required libraries:
-
-   pip install -r app.py/requirements.txt
+pip install -r requirements.txt
 
 3. Run the application:
 
-   py -m streamlit run app.py/dashboard.py
+streamlit run app.py/dashboard.py
 
-4. Open the local URL displayed in the terminal.
+🎯 Project Objective
+
+To make learning more organized, interactive, and productive through a centralized student learning dashboard.
+
+👩‍💻 Developer
+
+Created as a student project using Python and Streamlit.
